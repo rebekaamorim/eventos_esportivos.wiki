@@ -1,6 +1,6 @@
 ## AppBar
 #### Principais propriedades
-- *title:* Define o título.
+- title: Define o título.
 - actions: Uma lista de widgets que são exibidos na área, geralmente são botões ou ícones de ação.
 - leading: Um widget que é exibido antes do título na AppBar, geralmente é usado para um botão de voltar ou de 
 menu.
