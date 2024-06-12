@@ -1,6 +1,6 @@
 ## AppBar
 #### Principais propriedades
-- title: Define o título.
+- *title:* Define o título.
 - actions: Uma lista de widgets que são exibidos na área, geralmente são botões ou ícones de ação.
 - leading: Um widget que é exibido antes do título na AppBar, geralmente é usado para um botão de voltar ou de 
 menu.
@@ -33,7 +33,7 @@ menu.
 
 ## Text
 #### Principais propriedades
--data (String): O texto a ser exibido.
+- data (String): O texto a ser exibido.
 - style (TextStyle): Define o estilo do texto, como a cor, o tamanho da fonte, a família da fonte, entre outros.
 - textAlign (TextAlign): Define o alinhamento do texto dentro de seu contêiner.
 - textDirection (TextDirection): Define a direção do texto, usado principalmente para idiomas que são lidos da direita para a esquerda.
