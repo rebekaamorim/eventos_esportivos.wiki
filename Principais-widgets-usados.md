@@ -1,5 +1,5 @@
 ## AppBar
-#### Principais propriedades
+### Principais propriedades
 - title: Define o título.
 - actions: Uma lista de widgets que são exibidos na área, geralmente são botões ou ícones de ação.
 - leading: Um widget que é exibido antes do título na AppBar, geralmente é usado para um botão de voltar ou de 
@@ -14,7 +14,7 @@ menu.
 - toolbarOpacity: Define a opacidade da AppBar.
 
 ## Container
-#### Principais propriedades
+### Principais propriedades
 - child: O widget filho do Container.
 - alignment: A alinhamento do filho dentro do Container.
 - padding: O espaçamento interno do Container.
@@ -32,7 +32,7 @@ menu.
 - height: A altura do Container.
 
 ## Text
-#### Principais propriedades
+### Principais propriedades
 - data (String): O texto a ser exibido.
 - style (TextStyle): Define o estilo do texto, como a cor, o tamanho da fonte, a família da fonte, entre outros.
 - textAlign (TextAlign): Define o alinhamento do texto dentro de seu contêiner.
@@ -46,7 +46,7 @@ menu.
 - textScaleFactor (double): Define o fator de escala do texto, usado para ajustar o tamanho do texto com base nas configurações de acessibilidade do dispositivo.
 
 ## InputDecoration
-## Principais propriedades
+### Principais propriedades
 - icon: Um ícone opcional a ser exibido antes do campo de entrada.
 - labelText: O texto a ser exibido como rótulo acima do campo de entrada quando ele não está focado.
 - labelStyle: O estilo do texto do rótulo.
@@ -78,7 +78,7 @@ menu.
 - splashColor (Color): A cor do efeito de respingo que é exibido quando o botão é tocado.
 
 ## ListTile
-#### Principais propriedades
+### Principais propriedades
 - leading (Widget): Um widget exibido antes do título do ListTile, geralmente usado para exibir um ícone ou uma imagem à esquerda do título.
 - title (Widget): O widget que contém o título principal do ListTile.
 - subtitle (Widget): O widget que contém um subtítulo opcional abaixo do título principal do ListTile.
