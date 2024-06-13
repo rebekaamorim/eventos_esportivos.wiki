@@ -1,5 +1,0 @@
-- Tela 1: na primeira tela é possível que o usuário faça o login no aplicativo, através da inserção de e-mail e senha.
-- Tela 2: após clicar no botão de entrar da tela login, o usuário tem acesso as informações de login, na tela Perfil que ele adicionou na tela anterior.
-- Tela 3: ao clicar no botão entrar novamente, o usuário navegará da tela Perfil para a tela Menu, onde terá as categorias esportivas que são apresentadas no app, possibilitando que o usuário acesse os eventos clicando em um dos ícones.
-- Tela 4: Através dos ícones de esportes, um tela de subMenu apresentará alguns eventos disponíveis.
-- Tela 5: Para saber as informações do evento, poderá clicar em um evento e assim navegará para a tela Detalhes de eventos, onde contém a descrição de cada um.
