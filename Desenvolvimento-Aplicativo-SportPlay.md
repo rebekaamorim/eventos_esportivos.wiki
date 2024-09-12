@@ -10,7 +10,7 @@ _Em geral, modificamos o protótipo, adicionando mais telas como Cadastro, Login
 #### - Tela 2: após clicar no botão de entrar da tela login, o usuário tem acesso as informações de login, na tela Perfil que ele adicionou na tela anterior.
 ![image](https://github.com/rebekaamorim/eventos_esportivos/assets/127617481/5d0cc2dc-9b3c-4584-8c78-0d81112d51bf)
 ### Tela Menu_modalidades
-#### - Tela 3: ao clicar no botão entrar novamente, o usuário navegará da tela Perfil para a tela Menu, onde terá as categorias esportivas que são apresentadas no app, possibilitando que o usuário acesse os eventos clicando em um dos ícones.
+#### - Tela 3: ao clicar no botão entrar novamente, o usuário navegará da tela Perfil para a tela Menu, onde terá as categorias esportivas que são apresentadas no app, e a navegação externa, possibilitando que o usuário acesse os eventos clicando em um dos ícones ou no botão de ver mais.
 ![image](https://github.com/rebekaamorim/eventos_esportivos/assets/127617481/91740c3e-58fa-4c5c-8506-4346f1ba482d)
 ### Tela Menu_eventos
 #### - Tela 4: Através dos ícones de esportes, um tela de subMenu apresentará alguns eventos disponíveis.
