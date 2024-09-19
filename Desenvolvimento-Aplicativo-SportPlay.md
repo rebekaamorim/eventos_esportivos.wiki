@@ -4,7 +4,7 @@ _A principio foi feito 5 telas, sendo elas: Login, Perfil, Menu de categoria dos
 _Em geral, modificamos o protótipo, adicionando mais telas como Cadastro, Login, tela Perfil e um Menu de eventos para uma modalidade específica. Além disso, foi feito modificações no layout da tela Menu de modalidade e de Detalhes, visando uma aparência mais intuitiva e agradável._
 
 ### Alterações feitas 2.0
-_Além das modificações citadas acima, foi adicionado uma função de navegação externa, esta presente no botão "Ver mais" na tela Menu. Ela permite que além das 4 modalidades apresentadas no APP, o usuário possa navegar em um site confiável que contêm mais opções de eventos esportivos de diferentes modalidades._
+_Além das modificações citadas acima, foi adicionado uma função de navegação externa, esta presente no botão "Veja outros esportes! :)" na tela Menu. Ela permite que além das 4 modalidades apresentadas no APP, o usuário possa navegar em um site confiável que contêm mais opções de eventos esportivos de diferentes modalidades._
 
 ### Tela login
 #### - Tela 1: na primeira tela é possível que o usuário faça o login no aplicativo, através da inserção de e-mail e senha.
