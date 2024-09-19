@@ -22,6 +22,5 @@ _Além das modificações citadas acima, foi adicionado uma função de navegaç
 ### Tela Detalhes
 #### - Tela 5: Para saber as informações do evento, poderá clicar em um evento e assim navegará para a tela Detalhes de eventos, onde contém a descrição de cada um.
 ![image](https://github.com/rebekaamorim/eventos_esportivos/assets/127617481/557951b2-5508-4361-a699-ef6fa6afb1e7)
-## Video do funcionamento
-https://github.com/rebekaamorim/eventos_esportivos/assets/127617481/62b7a1e7-12b8-4189-8f48-7bd9f9a8bdd0
-
+## Vídeo do funcionamento
+https://github.com/user-attachments/assets/58d7a199-58f1-4db8-8d1d-48150cf12239
