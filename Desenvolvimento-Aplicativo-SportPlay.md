@@ -15,7 +15,7 @@ _Além das modificações citadas acima, foi adicionado uma função de navegaç
 ![image](https://github.com/rebekaamorim/eventos_esportivos/assets/127617481/5d0cc2dc-9b3c-4584-8c78-0d81112d51bf)
 ### Tela Menu_modalidades
 #### - Tela 3: ao clicar no botão entrar novamente, o usuário navegará da tela Perfil para a tela Menu, onde terá as categorias esportivas que são apresentadas no app, e a navegação externa, possibilitando que o usuário acesse os eventos clicando em um dos ícones ou no botão de ver mais.
-![image](https://github.com/rebekaamorim/eventos_esportivos/assets/127617481/91740c3e-58fa-4c5c-8506-4346f1ba482d)
+![image](https://github.com/user-attachments/assets/143c5c7c-ab80-4e34-995d-634380c339b1)
 ### Tela Menu_eventos
 #### - Tela 4: Através dos ícones de esportes, um tela de subMenu apresentará alguns eventos disponíveis.
 ![image](https://github.com/rebekaamorim/eventos_esportivos/assets/127617481/a62f456a-b9fc-4e9a-bdf7-97725cad4c50)
